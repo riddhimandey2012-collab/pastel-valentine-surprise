@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💗</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Background Elements -->
+    <div class="background-container">
+        <div class="floating-heart">💗</div>
+        <div class="floating-heart">💕</div>
+        <div class="floating-heart">💖</div>
+        <div class="floating-sparkle">✨</div>
+        <div class="floating-sparkle">✨</div>
+        <div class="floating-sparkle">✨</div>
+    </div>
+
+    <!-- Section 1: The Question -->
+    <section id="section1" class="section active">
+        <div class="question-container">
+            <h1 class="question-text">💗 Will You Be My Valentine? 💗</h1>
+            <div class="button-container">
+                <button class="btn btn-yes" onclick="handleYes()">🌸 Yes, of course</button>
+                <button class="btn btn-no" id="noBtn" onclick="handleNo()">🌷 No</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: The Surprise Message -->
+    <section id="section2" class="section">
+        <div class="surprise-container">
+            <h2 class="surprise-title">✨ I Have a Little Surprise for You… ✨</h2>
+            
+            <!-- Heart Bloom Animation -->
+            <div class="heart-bloom">
+                <div class="bloom-heart">💕</div>
+                <div class="bloom-heart">💗</div>
+                <div class="bloom-heart">💖</div>
+                <div class="bloom-heart">💕</div>
+                <div class="bloom-heart">💗</div>
+            </div>
+
+            <p class="sweet-message">You make my world softer, brighter, and happier every single day 💕</p>
+            
+            <button class="btn btn-surprise" onclick="handleSurprise()">🎁 Open Your Surprise</button>
+        </div>
+    </section>
+
+    <!-- Section 3: Final Message -->
+    <section id="section3" class="section">
+        <div class="final-container">
+            <h1 class="final-message">🌷 Happy Valentine's Day, My Favorite Person 💖</h1>
+            <p class="final-subtitle">I'm so lucky to have you.</p>
+            <div class="celebration-hearts">
+                <span>💕</span>
+                <span>💗</span>
+                <span>💖</span>
+                <span>💕</span>
+                <span>💗</span>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
